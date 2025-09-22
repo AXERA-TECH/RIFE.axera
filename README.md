@@ -87,7 +87,7 @@ The audio will be merged after interpolation process
 |RIFE(720P)|200|
 
 ### Reference
-https://github.com/hzwer/ECCV2022-RIFE
+https://github.com/hzwer/Practical-RIFE
 
 
 ## 技术讨论
