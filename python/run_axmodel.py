@@ -13,7 +13,7 @@ from tqdm import tqdm
 from queue import Queue, Empty
 
 parser = argparse.ArgumentParser(description='Interpolation for a pair of images')
-parser.add_argument('--video', dest='video', type=str, default='../video/demo_Trim.mp4')
+parser.add_argument('--video', dest='video', type=str, default='./demo.mp4')
 parser.add_argument('--output', dest='output', type=str, default=None)
 parser.add_argument('--img', dest='img', type=str, default=None)
 parser.add_argument('--montage', dest='montage', action='store_true', help='montage origin video')
@@ -75,7 +75,7 @@ def pad_image(img, padding):
 def run(args):
     '''onnx inference'''
     # model
-    session = axe.InferenceSession(args.model, providers=['AxEngineExecutionProvider'])
+    session = axe.InferenceSession(args.model)
     output_names = [x.name for x in session.get_outputs()]
     input_name = session.get_inputs()[0].name 
     
