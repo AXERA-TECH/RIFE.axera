@@ -12,14 +12,14 @@ pip install -r requirements.txt
 在https://github.com/hzwer/Practical-RIFE/blob/main/inference_video.py 中增加如下代码:
 
 ```
-flownet = model.flownet.cpu().eval()
+flownet = model.flownet.eval()
 dummy_input = torch.randn(1, 6, 768, 1280)
 target_onnx_file = 'rife_x2_720p.onnx'
 torch.onnx.export(flownet,
 				  dummy_input,
 				  target_onnx_file,
 				  export_params=True,
-				  opset_version=13,
+				  opset_version=16,
 				  do_constant_folding=True,
 				  dynamic_axes={})
 logger.info(f"Export model onnx to {target_onnx_file} finished")
