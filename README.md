@@ -2,7 +2,7 @@
 - RIFE DEMO on Axera
 - for paper 'Real-Time Intermediate Flow Estimation for Video Frame Interpolation' (ECCV 2022)
 - 目前支持  Python 语言 
-- 预编译模型下载[models](https://github.com/wzf19947/PPOCR_v5/releases/download/v1.0.0/model.tar.gz)。如需自行转换请参考[模型转换](/model_convert/README.md)
+- 预编译模型下载[models](https://huggingface.co/AXERA-TECH/RIFE.axera/tree/main/model)。如需自行转换请参考[模型转换](/model_convert/README.md)
 
 ## 支持平台
 
@@ -46,7 +46,6 @@ demo.mp4, 128.0 frames in total, 25.0FPS to 50.0FPS
 The audio will be merged after interpolation process
  99%|██████████████████████████████████████▋| 127/128.0 [05:17<00:02,  2.50s/it]
 ``` 
-![output](asserts/res_onnx.jpg)
 
 ##### 基于AXEngine运行  
 在开发板上运行命令
@@ -69,7 +68,6 @@ demo.mp4, 128.0 frames in total, 25.0FPS to 50.0FPS
 The audio will be merged after interpolation process
  99%|██████████████████████████████████████▋| 127/128.0 [01:38<00:00,  1.29it/s]
 ``` 
-![output](asserts/res_ax.jpg)
 
 
 运行参数说明:  
